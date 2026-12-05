@@ -19,7 +19,11 @@ Windows'ta, aşağıdaki HID kimliklerinden birine sahip klavyeler:
 
 Emin değilseniz `--list` komutuyla kontrol edin (aşağıda).
 
-## Kurulum ve çalıştırma
+## İndir (Python gerekmez)
+
+[Sürümler](https://github.com/gokalpc/klavye-isigi-plus/releases/latest) sayfasından **KlavyeIsigiPlus.exe** dosyasını indirip çift tıklayın. Exe imzasız olduğu için Windows uyarı gösterebilir: **Ek bilgi → Yine de çalıştır**. SHA-256 özeti sürüm notlarındadır.
+
+## Kaynak koddan çalıştırma
 
 1. [Python 3](https://www.python.org/downloads/) kurun (kurulumda "Add Python to PATH" seçili olsun).
 2. Bu klasördeki **`Baslat.bat`** dosyasına çift tıklayın.
